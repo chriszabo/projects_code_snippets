@@ -1,0 +1,26 @@
+Django==6.0.1
+django-ninja==1.5.3
+psycopg[binary]
+django-cors-headers
+gunicorn
+dj-database-url
+django-unfold
+Pillow
+markdown
+pydantic[email]
+requests
+trafilatura
+celery
+redis
+django-redis
+deep-translator
+nltk
+langdetect
+fuzzywuzzy
+python-Levenshtein
+
+-f https://download.pytorch.org/whl/cpu
+torch
+transformers
+sentencepiece
+accelerate
